@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <%- include("partials/nav") %>
+  <main class="container">
+    <% if (closed) { %>
+      <section class="card">
+        <h1>We’re closed right now ⏰</h1>
+        <p>Mon–Fri from <b>09:00</b> to <b>17:00</b></p>
+        <p class="muted"><%= now %></p>
+      </section>
+    <% } else { %>
+      <section class="card">
+        <h1>Home</h1>
+        <p>Welcome! This is the home page.</p>
+      </section>
+    <% } %>
+  </main>
+</body>
+</html>
